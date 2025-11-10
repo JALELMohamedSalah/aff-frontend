@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Router, RouterOutlet, RouterLink } from '@angular/router';
+
 
 @Component({
   selector: 'app-root',
@@ -9,4 +10,11 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected title = 'affigen-test';
+
+    constructor(private router: Router) {}
+
+goToCreateVendor() {
+    this.router.navigate(['/vendor/create']);
+  }
+
 }
